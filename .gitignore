@@ -179,3 +179,8 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Project-specific dataset and model artifacts
+PlantVillage-Dataset.zip
+PlantVillage-Dataset/
+plant_disease_best.keras
